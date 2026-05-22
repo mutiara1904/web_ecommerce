@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>LOOKIN</title>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport"  content="width=device-width, initial-scale=1.0">
+        
+    </head>
+    <body>
+        <!--navigasi-->
+        <nav >
+            <div class="nav-container">
+                <div class="logo">LOOKIN.</div>
+                <ul class="nav-links">
+                    <li><a href="#Men">Men</a></li>
+                    <li><a href="#Women">Women</a></li>
+                    <li><a href="#kids">Kids</a></li>
+                    <li><a href="#Accessories">Accessories</a></li>
+                    <li><a href="#newin">New in</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="nav-icon">🔍</div>
+                    <div class="nav-icon" id="cartIcon">🛒 <span class="cart-count">0</span></div>
+                    <div class="nav-icon">👤</div>
+                    <div class="nav-icon" id="wishlistIcon">♡ <span class="wishlist-count">0</span></div>
+                </div>
+            </div>
+        </nav>
+
+        <!--hero section-->
+        <section class="hero">
+            <div class="hero-slide active">
+                <img src="https://images.ctfassets.net/prxuf37q3ta2/71IM5paoqHMsUT3kIhE4jE/0f03fd93ad4157927ba377e565c06387/03542_XBU_SUMMER_STYLE_25_WW_01-0295_V3_HR.jpg?w=2560&fm=webp" class="hero-image" alt="Summer Essentials Collection">
+                <div class="hero-content">
+                    <div class="hero-subtitle">Collection 2026</div>
+                    <h1 class="hero-title">Summer Essentials Collection</h1>
+
+                    <p class="hero-description">A selected collection for summer with simple designs and breathable materials. Stay comfortable, stay stylish, all day long.</p>
+                    <a href="#product" class="btn-primary">Explore Collection →</a>
+                </div>
+            </div>
+        </section>
+
+        <!--categori-->
+        <section class="categories">
+            <div class="section-header">
+                <h2 class="section-title">Shop By Category</h2>
+            </div>
+            <div class="category-grid">
+                <div class="category-card">
+                    <img src="https://i.ebayimg.com/images/g/ZgIAAOSw~35izfrf/s-l1200.jpg">
+                    <div class="category-overlay">
+                        <div class="category-name">Men's collection</div>
+                        <a href="#men's" class="btn-category">shop</a>  
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://fabrikstyle.com/cdn/shop/files/CopyofShopifyTemplate_8_2b9d20a8-433b-450b-9cdf-e78fbf83208e.jpg?v=1768940605&width=1440">
+                    <div class="category-overlay">
+                        <div class="category-name"> Women's collection</div>
+                        <a href="#women's" class="btn-category">shop</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://image.uniqlo.com/UQ/ST3/id/imagesgoods/483408/item/idgoods_31_483408_3x4.jpg?width=400">
+                    <div class="category-overlay">
+                        <div class="category-name">Kids collection</div>
+                        <a href="#kid" class="btn-category">shop</a>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <img src="https://images.stockcake.com/public/2/e/9/2e91ed69-681e-483d-98ba-74d5ef3bb205_large/luxury-accessories-collection-stockcake.jpg">
+                    <div class="category-overlay">
+                        <div class="category-name">Accecories</div>
+                        <a href="#acc" class="btn-category">shop</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--produk-->
+        <section class="products" id="products">
+           <div class="products-container">
+
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <p class="section-subtitle">Handpicked favorites just for you</p>
+                </div>
+
+                <div class="filter-bar">
+                   <div class="filter-tabs">
+                        <button class="filter-tab active">All</button>
+                        <button class="filter-tab">New Arrivals</button>
+                        <button class="filter-tab">Best Sellers</button>
+                   </div> 
+                </div>
+                <div class="product-grid">
+                    <!--produk1-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Evelyn Dress',899000,'https://dynamic.zacdn.com/mE9agN8RK688K39SAbKnAfqxGJY=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/llaces-1897-0895723-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/mE9agN8RK688K39SAbKnAfqxGJY=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/llaces-1897-0895723-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/O5Ibw9FrfehWWb5vBA2zJDArgbM=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/llaces-1897-0895723-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Evelyn Dress</div>
+                            <div class="product-color">3 Colors</div>
+                            <div class="product-price">
+                                <span class="price">Rp 899.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Evelyn Dress', 899000,'https://dynamic.zacdn.com/mE9agN8RK688K39SAbKnAfqxGJY=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/llaces-1897-0895723-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+                    <!--produk2-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Cg T-Shirt Oversize',279000,'https://dynamic.zacdn.com/Rx4aOQtRy_dnj2WJBcegBmW1MiA=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-2569-3032425-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/Rx4aOQtRy_dnj2WJBcegBmW1MiA=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-2569-3032425-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/MDqu2kkOvR8KAuo0FAjDhlyG9E0=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-2569-3032425-3.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Cg T-Shirt Oversize</div>
+                            <div class="product-color"> 3 Colors</div>
+                            <div class="product-price">
+                                <span class="price">Rp 279.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Cg T-Shirt Oversize', 279000,'https://dynamic.zacdn.com/Rx4aOQtRy_dnj2WJBcegBmW1MiA=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-2569-3032425-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+                    
+                    <!--produk3-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Blizzard',313000,'https://dynamic.zacdn.com/1i1FrtdgPt2ZtLvDeKCWTC8Vz_4=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/hush-puppies-6528-7324915-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <span class="product-badge">New</span>
+                            <img src="https://dynamic.zacdn.com/1i1FrtdgPt2ZtLvDeKCWTC8Vz_4=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/hush-puppies-6528-7324915-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/qjhN8EIj71rcPacqea9lzEBFLHA=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/hush-puppies-6528-7324915-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Blizzard</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 313.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Blizzard',313000,'https://dynamic.zacdn.com/1i1FrtdgPt2ZtLvDeKCWTC8Vz_4=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/hush-puppies-6528-7324915-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk4-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Planiti celana panjang',599000,'https://dynamic.zacdn.com/-19Sj2_9rOtsle0nBA0mUVYM0hs=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/platini-8702-9942834-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <span class="product-badge">New</span>
+                            <img src="https://dynamic.zacdn.com/-19Sj2_9rOtsle0nBA0mUVYM0hs=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/platini-8702-9942834-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/vQ0phNwKmn0lDKvh7l8N-dX39Ac=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/platini-8702-9942834-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Planiti Celana Pria</div>
+                            <div class="product-color">5 Colors</div>
+                            <div class="product-price">
+                                <span class="price">Rp 599.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Planiti celana panjang',599000,'https://dynamic.zacdn.com/-19Sj2_9rOtsle0nBA0mUVYM0hs=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/platini-8702-9942834-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk5-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Keona Blouse',439900,'https://dynamic.zacdn.com/d3moC6clYjT-KO1iy3MewLEz2Sg=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/exitkids-8115-7653425-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/d3moC6clYjT-KO1iy3MewLEz2Sg=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/exitkids-8115-7653425-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/34nZjXUBbV4zqKT9fqudbJlaeQ0=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/exitkids-8115-7653425-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Keona Blouse</div>
+                            <div class="product-color">4 Colors</div>
+                            <div class="product-price">
+                                <span class="price">439.900</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Keona Blouse',439900,'https://dynamic.zacdn.com/d3moC6clYjT-KO1iy3MewLEz2Sg=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/exitkids-8115-7653425-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk6-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Celana Rayon Fashion',579000,'https://dynamic.zacdn.com/LEF8LJdmEnMVKNWg3N6ij0uDNrM=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-3855-0967484-4.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/LEF8LJdmEnMVKNWg3N6ij0uDNrM=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-3855-0967484-4.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/z31YQ08C-epXjZRyU7uzb6Dxg38=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-3854-0967484-3.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Celana Fashion Rayon</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 579.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Celana Rayon Fashion', 579000,'https://dynamic.zacdn.com/LEF8LJdmEnMVKNWg3N6ij0uDNrM=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-3855-0967484-4.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk7-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Latifa Flower Dress',799900,'https://dynamic.zacdn.com/232db32e-10f1-4de5-8a24-48cc3fca7cf8/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/16563132-1_232db32e-10f1-4de5-8a24-48cc3fca7cf8-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://matahari.com/cdn/shop/files/16563132_1_232db32e-10f1-4de5-8a24-48cc3fca7cf8_1800x1800.jpg?v=1741905352" class="product-image">
+                            <img src="https://matahari.com/cdn/shop/files/16563132_5_c5ead56b-c55a-41ec-b35d-8c57bd848a90_1800x1800.jpg?v=1741905358" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Latifa Flower Dress</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 799.900</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Latifa Flower Dress', 799900,'https://matahari.com/cdn/shop/files/16563132_1_232db32e-10f1-4de5-8a24-48cc3fca7cf8_1800x1800.jpg?v=1741905352')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk8-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Pique Kaos Kerah Pria',99000,'https://dynamic.zacdn.com/26758190-1_4005c3f4-2ffa-44d0-8a01-a9364b4c346c/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/26758190-1_4005c3f4-2ffa-44d0-8a01-a9364b4c346c-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://matahari.com/cdn/shop/files/26758190-1_4005c3f4-2ffa-44d0-8a01-a9364b4c346c_1800x1800.jpg?v=1764515792" class="product-image">
+                            <img src="https://matahari.com/cdn/shop/files/26758190-5_9dda6057-a8df-4ce1-a801-12dec7527aef_1800x1800.jpg?v=1764515831" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Pique Kaos Kerah Pria</div>
+                            <div class="product-color">5 Colors</div>
+                            <div class="product-price">
+                                <span class="price">Rp 99.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Pique Kaos Kerah Pria', 99000,'https://matahari.com/cdn/shop/files/26758190-1_4005c3f4-2ffa-44d0-8a01-a9364b4c346c_1800x1800.jpg?v=1764515792')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk9-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist"  onclick="toggleWishlist('Petite St Mawes White Rose Gold',2037900,'https://dynamic.zacdn.com/T_K0MkAxBBx_bcybQB4qWR0nyEo=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/daniel-wellington-7221-8583722-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <span class="product-badge">New</span>
+                            <img src="https://dynamic.zacdn.com/T_K0MkAxBBx_bcybQB4qWR0nyEo=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/daniel-wellington-7221-8583722-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/gZpp1-iDtJuNyHtgSBNXE7S3OGw=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/daniel-wellington-7221-8583722-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Petite St Mawes White Rose Gold </div>
+                            <div class="product-color">1 color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 2.037.900</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Petite St Mawes White Rose Gold', 2037900,'https://dynamic.zacdn.com/T_K0MkAxBBx_bcybQB4qWR0nyEo=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/daniel-wellington-7221-8583722-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk10-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('CCSL Celana Bermuda',339000,'https://dynamic.zacdn.com/-WlKxkIbxv_AMOMdFncc_DKy0sU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-4035-3674425-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/-WlKxkIbxv_AMOMdFncc_DKy0sU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-4035-3674425-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/zsNJ2sBlW-ysyGFYhCqTFNW1aew=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-4042-3674425-4.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">CCSL Celana Bermuda</div>
+                            <div class="product-color">2 Colors</div>
+                            <div class="product-price">
+                                <span class="price">Rp 339.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('CCSL Celana Bermuda', 339000,'https://dynamic.zacdn.com/-WlKxkIbxv_AMOMdFncc_DKy0sU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/cardinal-4035-3674425-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk 11-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Mens Fitzgerald Leather Six Card Wallet - Black',971000,'https://dynamic.zacdn.com/rOyCTDNvXMVBhGmKBNTGNe5yu3M=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/lacoste-5659-9084922-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/rOyCTDNvXMVBhGmKBNTGNe5yu3M=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/lacoste-5659-9084922-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/TAl8G88eysyliEOUNleQS4mvKdM=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/lacoste-2981-9084922-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Men's Fitzgerald Leather Six Card Wallet - Black</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 971.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Mens Fitzgerald Leather Six Card Wallet - Black',971000,'https://dynamic.zacdn.com/rOyCTDNvXMVBhGmKBNTGNe5yu3M=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/lacoste-5659-9084922-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk 12-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Osella Kids Basic Regular T-Shirt',97900,'https://dynamic.zacdn.com/WOg7f10ID2AIrGeCLuY7daWMzb4=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/osella-kids-6341-7768215-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/WOg7f10ID2AIrGeCLuY7daWMzb4=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/osella-kids-6341-7768215-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/J5tocw0sz45ibPLiQoZ2JZfRwpE=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/osella-kids-6342-7768215-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Osella Kids Basic Regular T-Shirt</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 97.900</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Osella Kids Basic Regular T-Shirt', 97900,'https://dynamic.zacdn.com/WOg7f10ID2AIrGeCLuY7daWMzb4=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/osella-kids-6341-7768215-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk 13-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('MAROON RED SHORT-SLEEVED SHIRT FOR WOMEN',224000,'https://dynamic.zacdn.com/rw6jwZ1DMAz2n8lLesbbIKDWkBI=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/valino-8196-9208525-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/rw6jwZ1DMAz2n8lLesbbIKDWkBI=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/valino-8196-9208525-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/mbbyn6Nn2DuTYF3a5mWL3Q6nbQU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/valino-8197-9208525-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">MAROON RED SHORT-SLEEVED SHIRT FOR WOMEN</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 224.000</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('MAROON RED SHORT-SLEEVED SHIRT FOR WOMEN',224000 ,'https://dynamic.zacdn.com/rw6jwZ1DMAz2n8lLesbbIKDWkBI=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/valino-8196-9208525-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk 14-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Wide Leg Light Denim Pants',199900,'https://dynamic.zacdn.com/apPp7zCjjXjNhFtjolZJVeQnhJ0=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/executive-3466-4709525-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/apPp7zCjjXjNhFtjolZJVeQnhJ0=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/executive-3466-4709525-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/phLFvIxTgsKYPg3v6FEtrjsrXns=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/executive-3466-4709525-2.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Wide Leg Light Denim Pants</div>
+                            <div class="product-color">1 Color</div>
+                            <div class="product-price">
+                                <span class="price">Rp 199.900</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Wide Leg Light Denim Pants', 199900,'https://dynamic.zacdn.com/apPp7zCjjXjNhFtjolZJVeQnhJ0=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/executive-3466-4709525-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+
+                    <!--produk 15-->
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <button class="btn-wishlist" onclick="toggleWishlist('Mens Relaxed Fit Short Sleeve Graphic T-Shirt',199500,'https://dynamic.zacdn.com/Wg0DmETdC3bDt3Qrz1b-SSOewZU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/levi-s-3744-1085694-1.jpg')">
+                                <span class="wishlist-icon">♡</span>
+                            </button>
+                            <img src="https://dynamic.zacdn.com/Wg0DmETdC3bDt3Qrz1b-SSOewZU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/levi-s-3744-1085694-1.jpg" class="product-image">
+                            <img src="https://dynamic.zacdn.com/T-z3vcE7hrk05i87FUvwnMJdikk=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/levi-s-3744-1085694-4.jpg" class="product-image-hover">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Men's Relaxed Fit Short Sleeve Graphic T-Shirt </div>
+                            <div class="product-color">4 Colors</div>
+                            <div class="product-price">
+                                <span class="price">Rp 199.500</span>
+                            </div>
+                            <button class="add-item" onclick="addToCart('Mens Relaxed Fit Short Sleeve Graphic T-Shirt', 199500,'https://dynamic.zacdn.com/Wg0DmETdC3bDt3Qrz1b-SSOewZU=/filters:quality(70):format(webp)/https://static-id.zacdn.com/p/levi-s-3744-1085694-1.jpg')">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+        </section>
+        <!--news-->
+        <section class="newsletter">
+            <div class="newsletter-container">
+                <h2>Join Our Community</h2>
+                <p>Subscribe to receive exclusive offers, style inspiration, and early access to new collections.</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </section>
+        <!--footer-->
+        <footer>
+            <div class="footer-container">
+                <div >
+                    <div class="footer-brand">LOOKIN.</div>
+                    <p class="footer-description">Presenting an exclusive collection with selected materials and timeless designs for you who appreciate quality and elegance in every detail.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Kids</a></li>
+                        <li><a href="#">Accecories</a></li>
+                        <li><a href="#">New in</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Help</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>About us</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Out Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 LOOKIN. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <!--sidebar keranjang-->
+        <div class="cart-overlay" id="cartOverlay"></div>
+        <div class="cart-sidebar " id="cartSidebar">
+            <div class="cart-header">
+                <h3>Shopping Cart</h3>
+                <button class="cart-close" id="cartClose">✕</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p style="text-align: center; color: var(--text-secondary); padding: 2rem;">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">Rp 0</span>
+                </div>
+                <button class="btn-checkout">Procced to checkout</button>
+            </div>
+        </div>
+        <!--sidebar wishlist-->
+        <div class="wishlist-overlay" id="wishlistOverlay"></div>
+        <div class="wishlist-sidebar" id="wishlistSidebar">
+            <div class="wishlist-header" >
+                <h3>My wishlist</h3>
+                <button class="wishlist-close" id="wishlistClose">✕</button>
+            </div>
+            <div class="wishlist-items" id="wishlistItems">
+                <p style="text-align: center; color: var(--text-secondary); padding: 2rem;">your wishlist is empty</p>
+            </div>
+            <div class="wishlist-footer">
+                <button class="add-to-cart" onclick="addAllToCart()">Add all to cart</button>
+            </div>
+        </div>
+        <script>
+            // ============================================
+    // CART
+    // ============================================
+    let cart = [];
+    let cartCount = 0;
+
+    // ✅ Tambah parameter image
+    function addToCart(name, price, image) {
+        const existingIndex = cart.findIndex(item => item.name === name);
+
+        if (existingIndex > -1) {
+            // Produk sudah ada → tambah quantity saja
+            cart[existingIndex].quantity++;
+        } else {
+            // Produk baru → tambah ke cart dengan image
+            cart.push({ name, price, image, quantity: 1 });
+            cartCount++;
+        }
+
+        updateCart();
+        openCart();
+    }
+
+    function updateCart() {
+        document.querySelector('.cart-count').textContent = cartCount;
+
+        const cartItemsContainer = document.getElementById('cartItems');
+
+        if (cart.length === 0) {
+            cartItemsContainer.innerHTML = '<p style="text-align: center; color: var(--text-secondary); padding: 2rem;">Your cart is empty</p>';
+        } else {
+            cartItemsContainer.innerHTML = cart.map((item, index) => `
+                <div class="cart-item">
+                    <!-- ✅ Pakai item.image bukan URL hardcode -->
+                    <img src="${item.image}" class="cart-item-image" alt="${item.name}">
+                    <div class="cart-item-details">
+                        <div class="cart-item-name">${item.name}</div>
+                        <div class="cart-item-price">Rp ${item.price.toLocaleString('id-ID')}</div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn" onclick="updateQuantity(${index}, -1)">-</button>
+                            <span>${item.quantity}</span>
+                            <button class="qty-btn" onclick="updateQuantity(${index}, 1)">+</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+        document.getElementById('cartTotal').textContent = 'Rp ' + total.toLocaleString('id-ID');
+    }
+
+    function updateQuantity(index, change) {
+        cart[index].quantity += change;
+        if (cart[index].quantity <= 0) {
+            cart.splice(index, 1);
+            cartCount--;
+        }
+        updateCart();
+    }
+
+    function openCart() {
+        document.getElementById('cartSidebar').classList.add('open');
+        document.getElementById('cartOverlay').classList.add('active');
+    }
+
+    function closeCart() {
+        document.getElementById('cartSidebar').classList.remove('open');
+        document.getElementById('cartOverlay').classList.remove('active');
+    }
+
+    // ============================================
+    // WISHLIST
+    // ============================================
+    let wishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+    let wishlistCount = wishlist.length;
+
+    function toggleWishlist(name, price, image) {
+        const existingIndex = wishlist.findIndex(item => item.name === name);
+
+        if (existingIndex > -1) {
+            wishlist.splice(existingIndex, 1);
+            wishlistCount--;
+            showNotification('Removed from wishlist', 'remove');
+        } else {
+            wishlist.push({ name, price, image });
+            wishlistCount++;
+            showNotification('Added to wishlist!', 'add');
+            const btn = event.target.closest('.btn-wishlist');
+            if (btn) animateHeart(btn);
+        }
+
+        updateWishlistCount();
+        updateWishlistUI();
+        updateWishlistButtons();
+        localStorage.setItem('wishlist', JSON.stringify(wishlist));
+    }
+
+    function updateWishlistCount() {
+        const el = document.querySelector('.wishlist-count');
+        if (el) el.textContent = wishlistCount;
+    }
+
+    function updateWishlistUI() {
+        const container = document.getElementById('wishlistItems');
+        if (!container) return;
+
+        if (wishlist.length === 0) {
+            container.innerHTML = `
+                <div class="wishlist-empty">
+                    <div class="wishlist-empty-icon">♡</div>
+                    <p class="wishlist-empty-text">Your wishlist is empty</p>
+                </div>
+            `;
+        } else {
+            container.innerHTML = wishlist.map((item, index) => `
+                <div class="wishlist-item">
+                    <img src="${item.image}" class="wishlist-item-image" alt="${item.name}">
+                    <div class="wishlist-item-details">
+                        <div class="wishlist-item-name">${item.name}</div>
+                        <div class="wishlist-item-price">Rp ${item.price.toLocaleString('id-ID')}</div>
+                        <div class="wishlist-item-actions">
+                            <button class="btn-add-to-cart-from-wishlist" onclick="addToCartFromWishlist(${index})">
+                                Add to Cart
+                            </button>
+                            <button class="btn-remove-from-wishlist" onclick="removeFromWishlist(${index})">
+                                ✕
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+    }
+
+    function updateWishlistButtons() {
+        document.querySelectorAll('.btn-wishlist').forEach(button => {
+            const card = button.closest('.product-card');
+            if (!card) return;
+            const productName = card.querySelector('.product-name').textContent.trim();
+            const isLiked = wishlist.some(item => item.name === productName);
+
+            if (isLiked) {
+                button.classList.add('liked');
+                button.querySelector('.wishlist-icon').textContent = '♥';
+            } else {
+                button.classList.remove('liked');
+                button.querySelector('.wishlist-icon').textContent = '♡';
+            }
+        });
+    }
+
+    function removeFromWishlist(index) {
+        wishlist.splice(index, 1);
+        wishlistCount--;
+        updateWishlistCount();
+        updateWishlistUI();
+        updateWishlistButtons();
+        localStorage.setItem('wishlist', JSON.stringify(wishlist));
+        showNotification('Removed from wishlist', 'remove');
+    }
+
+    // ✅ addToCartFromWishlist pakai image dari wishlist
+    function addToCartFromWishlist(index) {
+        const item = wishlist[index];
+        addToCart(item.name, item.price, item.image);
+        showNotification(`${item.name} added to cart!`, 'cart');
+    }
+
+    function addAllToCart() {
+        if (wishlist.length === 0) return;
+        wishlist.forEach(item => addToCart(item.name, item.price, item.image));
+        showNotification(`${wishlist.length} items added to cart!`, 'cart');
+    }
+
+    function openWishlist() {
+        updateWishlistUI();
+        document.getElementById('wishlistSidebar').classList.add('open');
+        document.getElementById('wishlistOverlay').classList.add('active');
+    }
+
+    function closeWishlist() {
+        document.getElementById('wishlistSidebar').classList.remove('open');
+        document.getElementById('wishlistOverlay').classList.remove('active');
+    }
+
+    function animateHeart(button) {
+        button.classList.add('animate');
+        setTimeout(() => button.classList.remove('animate'), 600);
+    }
+
+    function showNotification(message, type) {
+        const notification = document.createElement('div');
+        notification.textContent = message;
+        notification.style.cssText = `
+            position: fixed;
+            top: 100px;
+            right: -300px;
+            background: white;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 10000;
+            transition: right 0.3s ease;
+            border-left: 4px solid ${type === 'add' ? '#4caf50' : type === 'remove' ? '#e74c3c' : '#2196f3'};
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+        `;
+        document.body.appendChild(notification);
+        setTimeout(() => notification.style.right = '20px', 100);
+        setTimeout(() => {
+            notification.style.right = '-300px';
+            setTimeout(() => notification.remove(), 300);
+        }, 3000);
+    }
+
+    // ============================================
+    // EVENT LISTENERS
+    // ============================================
+    document.addEventListener('DOMContentLoaded', function () {
+
+        // Cart
+        document.getElementById('cartIcon').addEventListener('click', openCart);
+        document.getElementById('cartClose').addEventListener('click', closeCart);
+        document.getElementById('cartOverlay').addEventListener('click', closeCart);
+
+        // Wishlist
+        document.getElementById('wishlistIcon').addEventListener('click', openWishlist);
+        document.getElementById('wishlistClose').addEventListener('click', closeWishlist);
+        document.getElementById('wishlistOverlay').addEventListener('click', closeWishlist);
+
+        // Filter tabs
+        document.querySelectorAll('.filter-tab').forEach(tab => {
+            tab.addEventListener('click', function () {
+                document.querySelector('.filter-tab.active').classList.remove('active');
+                this.classList.add('active');
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+        // Init wishlist
+        updateWishlistCount();
+        updateWishlistUI();
+        updateWishlistButtons();
+    });
+        </script>
+    </body>
+</html>
